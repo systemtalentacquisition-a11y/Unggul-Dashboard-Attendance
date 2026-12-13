@@ -230,8 +230,8 @@ function render(){
  <section class="glass p info"><h2>Informasi Kehadiran</h2><div class="sub">Rekap ${fmtD(DT)} · ${ST=='BEFORE'?'Before':'After'} Reconsil · persentase terhadap grand total ${tc.grand.toLocaleString('id-ID')}</div><div class="ig">
  ${tile('c1','k','Finger Perfect',fpc,`D + N + Telat + Pulang Cepat + Telat & Pulang Cepat + Dinas · ${pg(fpc)}`)}${tile('c3','u','Reguler',T[6],`Reguler + MCU + MCUF · ${pg(T[6])}`)}${tile('c5','w','SIA',sia,`Sakit + Izin + Alpa · ${pg(sia)}`)}${tile('c4','q','Data Anomali',tc.an,`No In + No Out + No In&Out + Anomali · ${pg(tc.an)}`)}${tile('c6','m','Off',T[14],pg(T[14]))}${tile('c2','c','Cuti',T[15],`Cuti Roster + Cuti Tahunan + Travel · ${pg(T[15])}`)}</div></section>
  <section class="mg">
-${bt('Monitoring SIA','Sakit, Izin, Alpa','#b32a2a',[['Sakit',[11]],['Izin',[12]],['Alpa',[13]],['Total SIA',[11,12,13],1]],tc.grand)}
- ${bt('Data Finger Anomali','Persentase terhadap plan finger','#e0a21a',[['No In',[7]],['No Out',[8]],['No In & Out',[9]],['Anomali',[10]]],tc.plan)}
+${bt('Monitoring SIA','Sakit, Izin, Alpa','#b32a2a',[['Sakit',[11]],['Izin',[12]],['Alpa',[13]],['Total',[11,12,13],1]],tc.grand)}
+ ${bt('Data Finger Anomali','Persentase terhadap plan finger','#e0a21a',[['No In',[7]],['No Out',[8]],['No In & Out',[9]],['Anomali',[10]],['Total',[7,8,9,10],1]],tc.plan)}
  ${bt('Absensi','Persentase terhadap plan finger','#2f9e44',[['Terlambat',[2]],['Pulang Awal',[3]],['Terlambat & Pulang Cepat',[4]],['Total',[2,3,4],1]],tc.plan)}
  ${bt('Monitoring On & Off Site','On: D + N + Off + Telat + Pulang Cepat + Telat & Pulang Cepat + Dinas + Reguler · Off: Cuti + SIA','#17501f',[['On Site',[0,1,14,2,3,4,5,6]],['Off Site',[15,11,12,13]]],0,x=>`<i class="bar2"><u style="width:${(x*100).toFixed(1)}%"></u></i>`)}
  </section></div>
